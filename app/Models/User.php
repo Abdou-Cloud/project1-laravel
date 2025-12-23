@@ -21,6 +21,10 @@ class User extends Authenticatable
         'email',
         'password',
         'is_admin',
+        'username',
+        'birthday',
+        'about_me',
+        'profile_photo_path',
     ];
 
     /**
@@ -44,6 +48,7 @@ class User extends Authenticatable
             'email_verified_at' => 'datetime',
             'password' => 'hashed',
             'is_admin' => 'boolean',
+            'birthday' => 'date',
         ];
     }
 }
