@@ -18,6 +18,8 @@ class DatabaseSeeder extends Seeder
         $this->call([
             AdminUserSeeder::class,
             NewsSeeder::class,
+            FaqCategorySeeder::class,
+            FaqItemSeeder::class,
         ]);
 
         User::factory()->create([
