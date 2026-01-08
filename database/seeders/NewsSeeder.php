@@ -12,6 +12,21 @@ class NewsSeeder extends Seeder
      */
     public function run(): void
     {
-        \App\Models\News::factory(10)->create();
+        // Create 5 news items with recent dates (most recent first)
+        \App\Models\News::factory()->create([
+            'published_at' => now()->subDays(1),
+        ]);
+        \App\Models\News::factory()->create([
+            'published_at' => now()->subDays(3),
+        ]);
+        \App\Models\News::factory()->create([
+            'published_at' => now()->subDays(7),
+        ]);
+        \App\Models\News::factory()->create([
+            'published_at' => now()->subDays(14),
+        ]);
+        \App\Models\News::factory()->create([
+            'published_at' => now()->subDays(21),
+        ]);
     }
 }

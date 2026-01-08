@@ -31,9 +31,4 @@ class ContactReplyMail extends Mailable
             view: 'emails.contact-reply',
         );
     }
-
-    public function attachments(): array
-    {
-        return [];
-    }
 }

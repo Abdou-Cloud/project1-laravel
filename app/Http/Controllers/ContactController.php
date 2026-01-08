@@ -27,7 +27,12 @@ class ContactController extends Controller
 
         $message = ContactMessage::create($validated);
 
+        try {
         Mail::to('admin@ehb.be')->send(new ContactMessageMail($message));
+        } catch (\Exception $e) {
+            // Log error but don't fail the request
+            \Log::error('Failed to send contact message email: ' . $e->getMessage());
+        }
 
         return redirect()->route('contact.index')
             ->with('success', 'Thank you! Your message has been sent.');

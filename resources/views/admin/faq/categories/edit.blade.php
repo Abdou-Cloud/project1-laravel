@@ -1,14 +1,10 @@
-<x-app-layout>
-    <x-slot name="header">
-        <h2 class="font-semibold text-xl text-gray-800 leading-tight">
-            {{ __('Edit FAQ Category') }}
-        </h2>
-    </x-slot>
+@extends('layouts.admin')
 
-    <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
-            <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">
-                <div class="p-6 text-gray-900">
+@section('content')
+    <h1 class="text-2xl font-bold text-gray-900 mb-6">Edit FAQ Category</h1>
+
+    <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">
+        <div class="p-6 text-gray-900">
                     <form method="POST" action="{{ route('admin.faq-categories.update', $faqCategory) }}">
                         @csrf
                         @method('PATCH')
@@ -33,7 +29,7 @@
             </div>
         </div>
     </div>
-</x-app-layout>
+@endsection
 
 
 

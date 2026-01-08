@@ -30,9 +30,4 @@ class ContactMessageMail extends Mailable
             view: 'emails.contact-message',
         );
     }
-
-    public function attachments(): array
-    {
-        return [];
-    }
 }

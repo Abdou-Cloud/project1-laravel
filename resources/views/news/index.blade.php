@@ -1,12 +1,8 @@
-<x-app-layout>
-    <x-slot name="header">
-        <h2 class="font-semibold text-xl text-gray-800 leading-tight">
-            {{ __('News') }}
-        </h2>
-    </x-slot>
+@extends('layouts.public')
 
-    <div class="py-12">
-        <div class="max-w-7xl mx-auto sm:px-6 lg:px-8">
+@section('content')
+    <h1 class="text-3xl font-bold text-gray-900 mb-8">News</h1>
+
             <div class="space-y-6">
                 @forelse ($news as $article)
                     <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">
@@ -22,7 +18,7 @@
                                         </a>
                                     </h3>
                                     <p class="text-sm text-gray-600 mb-2">{{ $article->published_at->format('F j, Y') }}</p>
-                                    <p class="text-gray-700">{{ Str::limit($article->content, 200) }}</p>
+                            <p class="text-gray-700">{{ Str::limit($article->content, 180) }}</p>
                                     <a href="{{ route('news.show', $article) }}" class="text-indigo-600 hover:text-indigo-900 text-sm mt-2 inline-block">
                                         Read more →
                                     </a>
@@ -38,7 +34,5 @@
                     </div>
                 @endforelse
             </div>
-        </div>
-    </div>
-</x-app-layout>
+@endsection
 
