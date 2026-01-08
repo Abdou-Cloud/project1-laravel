@@ -9,13 +9,22 @@ class NewsController extends Controller
 {
     public function index(): View
     {
-        $news = News::orderBy('published_at', 'desc')->get();
+        $news = News::withCount('likedByUsers')
+            ->orderBy('published_at', 'desc')
+            ->get();
 
         return view('news.index', compact('news'));
     }
 
     public function show(News $news): View
     {
-        return view('news.show', compact('news'));
+        $news->loadCount('likedByUsers');
+        
+        $isLiked = false;
+        if (auth()->check()) {
+            $isLiked = auth()->user()->likedNews()->where('news_id', $news->id)->exists();
+        }
+
+        return view('news.show', compact('news', 'isLiked'));
     }
 }

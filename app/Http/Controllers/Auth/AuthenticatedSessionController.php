@@ -28,12 +28,12 @@ class AuthenticatedSessionController extends Controller
 
         $request->session()->regenerate();
 
-        // Redirect admin users to admin panel, others to dashboard
+        // Redirect admin users to admin panel, others to home
         if (Auth::user()->is_admin) {
-            return redirect()->intended(route('admin.users.index', absolute: false));
+            return redirect()->intended(route('admin.users.index'));
         }
 
-        return redirect()->intended(route('dashboard', absolute: false));
+        return redirect()->intended('/');
     }
 
     /**

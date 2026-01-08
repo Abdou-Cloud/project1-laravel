@@ -22,10 +22,12 @@
             <div class="mt-2 flex items-center space-x-4">
                 @if($user->profile_photo_path)
                     <img src="{{ asset('storage/' . $user->profile_photo_path) }}" alt="{{ $user->name }}" class="w-20 h-20 rounded-full object-cover">
-                @else
+                @elseif($user->name && !empty(trim($user->name)))
                     <div class="w-20 h-20 rounded-full bg-gray-300 flex items-center justify-center text-2xl text-gray-600">
-                        {{ strtoupper(substr($user->name, 0, 1)) }}
+                        {{ strtoupper(substr(trim($user->name), 0, 1)) }}
                     </div>
+                @else
+                    <div class="w-20 h-20 rounded-full bg-gray-300 flex items-center justify-center"></div>
                 @endif
                 <input id="profile_photo" name="profile_photo" type="file" class="block w-full text-sm text-gray-500 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-indigo-50 file:text-indigo-700 hover:file:bg-indigo-100" accept="image/*" />
             </div>

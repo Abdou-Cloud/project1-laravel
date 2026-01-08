@@ -30,10 +30,6 @@
             <div class="hidden md:flex items-center space-x-4">
                 @auth
                     <!-- User is logged in -->
-                    <a href="{{ route('dashboard') }}" class="text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium {{ request()->routeIs('dashboard') ? 'text-indigo-600 font-semibold' : '' }}">
-                        Dashboard
-                    </a>
-                    
                     @if(auth()->user()->username)
                         <a href="{{ route('profile.show', auth()->user()->username) }}" class="text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium {{ request()->routeIs('profile.show') ? 'text-indigo-600 font-semibold' : '' }}">
                             My Profile
@@ -122,10 +118,6 @@
                 <!-- Auth Links for Mobile -->
                 @auth
                     <div class="border-t border-gray-200 pt-2 mt-2">
-                        <a href="{{ route('dashboard') }}" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50 {{ request()->routeIs('dashboard') ? 'bg-gray-100 text-indigo-600' : '' }}">
-                            Dashboard
-                        </a>
-                        
                         @if(auth()->user()->username)
                             <a href="{{ route('profile.show', auth()->user()->username) }}" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-gray-900 hover:bg-gray-50 {{ request()->routeIs('profile.show') ? 'bg-gray-100 text-indigo-600' : '' }}">
                                 My Profile

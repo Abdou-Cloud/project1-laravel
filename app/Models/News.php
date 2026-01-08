@@ -22,4 +22,12 @@ class News extends Model
             'published_at' => 'datetime',
         ];
     }
+
+    /**
+     * Get the users who liked this news article.
+     */
+    public function likedByUsers()
+    {
+        return $this->belongsToMany(User::class, 'news_user_likes');
+    }
 }

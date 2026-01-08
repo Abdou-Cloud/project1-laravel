@@ -51,4 +51,12 @@ class User extends Authenticatable
             'birthday' => 'date',
         ];
     }
+
+    /**
+     * Get the news articles liked by this user.
+     */
+    public function likedNews()
+    {
+        return $this->belongsToMany(News::class, 'news_user_likes');
+    }
 }

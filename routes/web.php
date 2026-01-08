@@ -7,10 +7,6 @@ Route::get('/', function () {
     return view('welcome');
 });
 
-Route::get('/dashboard', function () {
-    return view('dashboard');
-})->middleware(['auth', 'verified'])->name('dashboard');
-
 Route::get('/users/{user:username}', [ProfileController::class, 'show'])->name('profile.show');
 
 Route::middleware('auth')->group(function () {
@@ -21,6 +17,9 @@ Route::middleware('auth')->group(function () {
 
 Route::get('/news', [\App\Http\Controllers\NewsController::class, 'index'])->name('news.index');
 Route::get('/news/{news}', [\App\Http\Controllers\NewsController::class, 'show'])->name('news.show');
+
+Route::post('/news/{news}/like', [\App\Http\Controllers\NewsLikeController::class, 'store'])->name('news.like');
+Route::delete('/news/{news}/like', [\App\Http\Controllers\NewsLikeController::class, 'destroy'])->name('news.unlike');
 
 Route::get('/faq', [\App\Http\Controllers\FaqController::class, 'index'])->name('faq.index');
 Route::post('/faq/suggest', [\App\Http\Controllers\FaqController::class, 'suggest'])->name('faq.suggest');
