@@ -13,7 +13,12 @@ class FaqItemController extends Controller
 {
     public function index(): View
     {
-        $items = FaqItem::with('category')->orderBy('faq_category_id')->orderBy('question')->get();
+        $items = FaqItem::with(['category' => function ($query) {
+            $query->select('id', 'name');
+        }])
+            ->orderBy('faq_category_id')
+            ->orderBy('question')
+            ->get();
 
         return view('admin.faq.items.index', compact('items'));
     }
@@ -41,6 +46,7 @@ class FaqItemController extends Controller
 
     public function edit(FaqItem $faqItem): View
     {
+        $faqItem->load('category');
         $categories = FaqCategory::orderBy('name')->get();
 
         return view('admin.faq.items.edit', compact('faqItem', 'categories'));

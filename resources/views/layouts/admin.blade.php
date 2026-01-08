@@ -23,26 +23,6 @@
         <div class="min-h-screen">
             @include('partials.nav')
 
-            <!-- Admin Header -->
-            <div class="bg-indigo-600 text-white">
-                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-                    <div class="flex items-center justify-between">
-                        <h1 class="text-2xl font-bold">Admin Panel</h1>
-                        <div class="flex items-center space-x-4">
-                            <a href="{{ route('admin.users.index') }}" class="text-white hover:text-indigo-200 px-3 py-1 rounded text-sm {{ request()->routeIs('admin.users.*') ? 'bg-indigo-700' : '' }}">Users</a>
-                            <a href="{{ route('admin.news.index') }}" class="text-white hover:text-indigo-200 px-3 py-1 rounded text-sm {{ request()->routeIs('admin.news.*') ? 'bg-indigo-700' : '' }}">News</a>
-                            <a href="{{ route('admin.faq-categories.index') }}" class="text-white hover:text-indigo-200 px-3 py-1 rounded text-sm {{ request()->routeIs('admin.faq-categories.*') ? 'bg-indigo-700' : '' }}">FAQ Categories</a>
-                            <a href="{{ route('admin.faq-items.index') }}" class="text-white hover:text-indigo-200 px-3 py-1 rounded text-sm {{ request()->routeIs('admin.faq-items.*') ? 'bg-indigo-700' : '' }}">FAQ Items</a>
-                            @if(Route::has('admin.faq-suggestions.index'))
-                                <a href="{{ route('admin.faq-suggestions.index') }}" class="text-white hover:text-indigo-200 px-3 py-1 rounded text-sm {{ request()->routeIs('admin.faq-suggestions.*') ? 'bg-indigo-700' : '' }}">FAQ Suggestions</a>
-                            @endif
-                            <a href="{{ route('admin.contact-messages.index') }}" class="text-white hover:text-indigo-200 px-3 py-1 rounded text-sm {{ request()->routeIs('admin.contact-messages.*') ? 'bg-indigo-700' : '' }}">Contact Messages</a>
-                            <a href="{{ url('/') }}" class="text-white hover:text-indigo-200 px-3 py-1 rounded text-sm border border-indigo-400">Back to Site</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
             <!-- Flash Messages -->
             @if(session('success'))
                 <div class="bg-green-100 border-l-4 border-green-500 text-green-700 p-4" role="alert">

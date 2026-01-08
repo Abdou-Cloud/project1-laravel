@@ -1,7 +1,7 @@
 @extends('layouts.public')
 
 @section('content')
-    <h1 class="text-3xl font-bold text-gray-900 mb-8">Frequently Asked Questions</h1>
+    <h1 class="text-3xl font-bold text-black mb-8">Frequently Asked Questions</h1>
 
     <div class="space-y-8">
         @forelse ($categories as $category)
@@ -12,8 +12,8 @@
                         <div class="space-y-4">
                             @foreach($category->items as $item)
                                 <div class="border-b border-gray-200 pb-4 last:border-b-0 last:pb-0">
-                                    <h4 class="font-medium text-gray-900 mb-2">{{ $item->question }}</h4>
-                                    <p class="text-gray-700 whitespace-pre-wrap">{{ $item->answer }}</p>
+                                    <h4 class="font-medium text-black mb-2">{{ $item->question }}</h4>
+                                    <p class="text-black whitespace-pre-wrap">{{ $item->answer }}</p>
                                 </div>
                             @endforeach
                         </div>
@@ -22,7 +22,7 @@
             @endif
         @empty
             <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">
-                <div class="p-6 text-gray-900 text-center">
+                <div class="p-6 text-black text-center">
                     <p>No FAQ items available.</p>
                 </div>
             </div>
@@ -37,18 +37,18 @@
 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
                     <div>
-                        <label for="name" class="block text-sm font-medium text-gray-700">Name (optional)</label>
+                        <label for="name" class="block text-sm font-medium text-black">Name (optional)</label>
                         <input type="text" name="name" id="name" value="{{ old('name') }}"
-                            class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                            class="mt-1 block w-full rounded-md border-gray-300 shadow-sm text-black bg-white focus:border-indigo-500 focus:ring-indigo-500">
                         @error('name')
                             <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
                         @enderror
                     </div>
 
                     <div>
-                        <label for="email" class="block text-sm font-medium text-gray-700">Email (optional)</label>
+                        <label for="email" class="block text-sm font-medium text-black">Email (optional)</label>
                         <input type="email" name="email" id="email" value="{{ old('email') }}"
-                            class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                            class="mt-1 block w-full rounded-md border-gray-300 shadow-sm text-black bg-white focus:border-indigo-500 focus:ring-indigo-500">
                         @error('email')
                             <p class="mt-1 text-sm text-red-600">{{ $message }}</p>
                         @enderror
@@ -56,7 +56,7 @@
                 </div>
 
                 <div class="mb-6">
-                    <label for="question" class="block text-sm font-medium text-gray-700">Question</label>
+                    <label for="question" class="block text-sm font-medium text-black">Question</label>
                     <textarea name="question" id="question" rows="3" required
                         class="mt-1 block w-full rounded-md border-gray-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500">{{ old('question') }}</textarea>
                     @error('question')
