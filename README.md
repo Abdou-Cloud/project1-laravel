@@ -98,3 +98,20 @@ Deze kan bekeken worden met:
 - DB Browser for SQLite
 - of via `php artisan tinker`
 
+## Bronvermelding
+
+- Stack Overflow – Laravel Questions  
+  https://stackoverflow.com/questions/tagged/laravel  
+  (gebruikt voor specifieke problemen zoals validatie, relaties en CSRF errors)
+
+- Stack Overflow – SQLite with Laravel  
+  https://stackoverflow.com/questions/tagged/sqlite+laravel
+
+- YouTube – Laravel Daily (losse tips & uitleg)  
+  https://www.youtube.com/@LaravelDaily  
+  (voor korte uitleg over Laravel concepts, geen volledige tutorial gevolgd)
+
+- YouTube – Code With Dary  
+  https://www.youtube.com/@CodeWithDary  
+  (voor verduidelijking van Blade en Eloquent basics)
+
