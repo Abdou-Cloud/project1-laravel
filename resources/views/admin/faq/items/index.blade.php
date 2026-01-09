@@ -12,7 +12,7 @@
                     @endif
 
                     <div class="mb-4">
-                        <a href="{{ route('admin.faq-items.create') }}" class="bg-indigo-600 px-4 py-2 rounded hover:bg-indigo-700 font-medium" style="color: white;">
+                        <a href="{{ route('admin.faq-items.create') }}" class="bg-indigo-600 px-4 py-2 rounded hover:bg-indigo-700 font-medium" style="color: black;">
                             Create FAQ Item
                         </a>
                     </div>

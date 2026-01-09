@@ -43,7 +43,7 @@
                 @auth
                     @if(auth()->id() === $user->id)
                         <div class="mt-6 pt-6 border-t border-gray-200">
-                            <a href="{{ route('profile.edit') }}" class="inline-block bg-indigo-600 text-white px-4 py-2 rounded hover:bg-indigo-700">
+                            <a href="{{ route('profile.edit') }}" class="inline-block bg-indigo-600 text-black px-4 py-2 rounded hover:bg-indigo-700">
                                 Edit Profile
                             </a>
                         </div>

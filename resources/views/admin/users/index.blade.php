@@ -58,7 +58,7 @@
                             </div>
                         </div>
 
-                        <button type="submit" class="bg-indigo-600 px-4 py-2 rounded hover:bg-indigo-700 font-medium" style="color: white;">
+                        <button type="submit" class="bg-indigo-600 px-4 py-2 rounded hover:bg-indigo-700 font-medium" style="color: black;">
                             Create User
                         </button>
                     </form>

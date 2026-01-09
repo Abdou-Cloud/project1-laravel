@@ -2,7 +2,7 @@
 
 @section('content')
     <div class="max-w-4xl mx-auto">
-        <h1 class="text-3xl font-bold text-gray-900 mb-8">Edit Profile</h1>
+        <h1 class="text-3xl font-bold text-black-900 mb-8">Edit Profile</h1>
 
         <div class="space-y-6">
             <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">

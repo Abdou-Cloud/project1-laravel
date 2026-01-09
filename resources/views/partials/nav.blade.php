@@ -7,7 +7,7 @@
                     <a href="{{ url('/') }}" class="text-2xl font-bold text-black hover:text-indigo-600 transition-colors duration-300">
                         MyBlog
                     </a>
-                    <p class="text-xs text-black">News, FAQ, and contact — in one place.</p>
+                    <p class="text-xs text-black">News, FAQ, and contact - in one place.</p>
                 </div>
                 <div class="flex items-center space-x-4">
                     <a href="{{ url('/') }}" class="text-black hover:text-black px-3 py-2 rounded-md text-sm font-medium {{ request()->is('/') ? 'text-indigo-600 font-semibold' : '' }}">
@@ -64,13 +64,13 @@
                     <!-- Logout form -->
                     <form method="POST" action="{{ route('logout') }}" class="inline">
                         @csrf
-                        <button type="submit" class="text-black hover:text-black px-3 py-2 rounded-md text-sm font-medium">
+                        <button type="submit" class="text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">
                             Logout
                         </button>
                     </form>
                 @else
                     <!-- Guest user -->
-                    <a href="{{ route('login') }}" class="text-black hover:text-black px-3 py-2 rounded-md text-sm font-medium">
+                    <a href="{{ route('login') }}" class="text-gray-700 hover:text-gray-900 px-3 py-2 rounded-md text-sm font-medium">
                         Login
                     </a>
                     @if(Route::has('register'))

@@ -7,7 +7,7 @@
                     <a href="{{ url('/') }}" class="text-2xl font-bold text-black hover:text-indigo-600 transition-colors duration-300">
                         MyBlog
                     </a>
-                    <p class="text-xs text-black">News, FAQ, and contact — in one place.</p>
+                    <p class="text-xs text-black">News, FAQ, and contact - in one place.</p>
                 </div>
                 <!-- Navigation Links -->
                 <div class="flex items-center space-x-4">
@@ -75,7 +75,7 @@
                         Login
                     </a>
                     @if(Route::has('register'))
-                        <a href="{{ route('register') }}" class="bg-indigo-600 text-white px-4 py-2 rounded-md text-sm font-medium hover:bg-indigo-700">
+                        <a href="{{ route('register') }}" class="bg-indigo-600 text-black px-4 py-2 rounded-md text-sm font-medium hover:bg-indigo-700">
                             Register
                         </a>
                     @endif

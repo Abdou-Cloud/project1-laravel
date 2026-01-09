@@ -11,7 +11,7 @@
             <div class="bg-white p-6 rounded-lg shadow-sm">
                 <h2 class="text-2xl font-semibold text-gray-900 mb-3">News</h2>
                 <p class="text-gray-600 mb-4">Stay updated with our latest news and announcements.</p>
-                <a href="{{ route('news.index') }}" class="inline-block bg-indigo-600 text-white px-6 py-2 rounded hover:bg-indigo-700">
+                <a href="{{ route('news.index') }}" class="inline-block bg-indigo-600 text-black px-6 py-2 rounded hover:bg-indigo-700">
                     View News
                 </a>
             </div>
@@ -19,7 +19,7 @@
             <div class="bg-white p-6 rounded-lg shadow-sm">
                 <h2 class="text-2xl font-semibold text-gray-900 mb-3">FAQ</h2>
                 <p class="text-gray-600 mb-4">Find answers to commonly asked questions.</p>
-                <a href="{{ route('faq.index') }}" class="inline-block bg-indigo-600 text-white px-6 py-2 rounded hover:bg-indigo-700">
+                <a href="{{ route('faq.index') }}" class="inline-block bg-indigo-600 text-black px-6 py-2 rounded hover:bg-indigo-700">
                     View FAQ
                 </a>
                 </div>
@@ -27,7 +27,7 @@
             <div class="bg-white p-6 rounded-lg shadow-sm">
                 <h2 class="text-2xl font-semibold text-gray-900 mb-3">Contact</h2>
                 <p class="text-gray-600 mb-4">Get in touch with us for any inquiries or support.</p>
-                <a href="{{ route('contact.index') }}" class="inline-block bg-indigo-600 text-white px-6 py-2 rounded hover:bg-indigo-700">
+                <a href="{{ route('contact.index') }}" class="inline-block bg-indigo-600 text-black px-6 py-2 rounded hover:bg-indigo-700">
                     Contact Us
                 </a>
                 </div>

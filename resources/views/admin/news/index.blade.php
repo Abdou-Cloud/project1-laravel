@@ -6,7 +6,7 @@
     <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">
         <div class="p-6 text-black">
             <div class="mb-4">
-                <a href="{{ route('admin.news.create') }}" class="bg-indigo-600 px-4 py-2 rounded hover:bg-indigo-700 font-medium" style="color: white;">
+                <a href="{{ route('admin.news.create') }}" class="bg-indigo-600 px-4 py-2 rounded hover:bg-indigo-700 font-medium" style="color: black;">
                     Create New Article
                 </a>
             </div>

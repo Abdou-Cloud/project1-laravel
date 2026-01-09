@@ -18,7 +18,7 @@
                         </div>
 
                         <div class="flex items-center gap-4">
-                            <button type="submit" class="bg-indigo-600 px-4 py-2 rounded hover:bg-indigo-700 font-medium" style="color: white;">
+                            <button type="submit" class="bg-indigo-600 px-4 py-2 rounded hover:bg-indigo-700 font-medium" style="color: black;">
                                 Create Category
                             </button>
                             <a href="{{ route('admin.faq-categories.index') }}" class="text-black hover:text-black">Cancel</a>

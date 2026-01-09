@@ -76,7 +76,7 @@
                             class="mt-1 block w-full rounded-md border-gray-300 shadow-sm text-black bg-white focus:border-indigo-500 focus:ring-indigo-500"></textarea>
                     </div>
                     <div class="flex items-center gap-4">
-                        <button type="submit" class="bg-green-600 px-4 py-2 rounded hover:bg-green-700 font-medium" style="color: white;">Approve</button>
+                        <button type="submit" class="bg-green-600 px-4 py-2 rounded hover:bg-green-700 font-medium" style="color: black;">Approve</button>
                         <button type="button" onclick="hideApproveModal()" class="text-black hover:text-black">Cancel</button>
                     </div>
                 </form>
