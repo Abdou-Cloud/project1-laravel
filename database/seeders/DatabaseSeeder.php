@@ -22,10 +22,13 @@ class DatabaseSeeder extends Seeder
             FaqItemSeeder::class,
         ]);
 
-        User::factory()->create([
-            'name' => 'Test User',
-            'username' => 'testuser',
-            'email' => 'test@example.com',
-        ]);
+        User::firstOrCreate(
+            ['username' => 'testuser'],
+            [
+                'name' => 'Test User',
+                'email' => 'test@example.com',
+                'password' => bcrypt('password'),
+            ]
+        );
     }
 }

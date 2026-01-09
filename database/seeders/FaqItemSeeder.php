@@ -51,7 +51,10 @@ class FaqItemSeeder extends Seeder
         ];
 
         foreach ($items as $item) {
-            \App\Models\FaqItem::create($item);
+            \App\Models\FaqItem::firstOrCreate(
+                ['question' => $item['question']],
+                $item
+            );
         }
     }
 }

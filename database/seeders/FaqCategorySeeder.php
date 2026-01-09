@@ -20,7 +20,7 @@ class FaqCategorySeeder extends Seeder
         ];
 
         foreach ($categories as $category) {
-            \App\Models\FaqCategory::create($category);
+            \App\Models\FaqCategory::firstOrCreate($category);
         }
     }
 }
